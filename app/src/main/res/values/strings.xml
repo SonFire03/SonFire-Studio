@@ -1,0 +1,250 @@
+<resources>
+<string name="app_name">SonFire Studio</string>
+<string name="brand">SONFIRE</string>
+<string name="studio_label">Studio créatif</string>
+<string name="welcome_eyebrow">VOTRE ATELIER PHOTO</string>
+<string name="welcome_title">Une image.\nVotre signature.</string>
+<string name="welcome_note">Composez, retouchez et donnez une nouvelle dimension à vos photos.</string>
+<string name="first_version">Version 0.6 · Éditeur photo local. Images de travail jusqu’à 2 048 px. Pinceaux, gomme et masques disponibles. Rectangle, lasso et masques disponibles. Les outils vidéo restent à venir.</string>
+<string name="new_photo">Créer depuis une photo</string>
+<string name="projects">Mes projets</string>
+<string name="no_projects">Vos projets apparaîtront ici après votre premier import.</string>
+<string name="project_default">Création %1$s</string>
+<string name="project_details">%1$d × %2$d px · %3$d calques</string>
+<string name="dimensions">%1$d × %2$d px</string>
+<string name="text_layer">Texte</string>
+<string name="image_layer">Image %1$d</string>
+<string name="tool_adjust">Réglages</string>
+<string name="tool_filters">Filtres</string>
+<string name="tool_layers">Calques</string>
+<string name="tool_text">Texte</string>
+<string name="tool_transform">Déplacer</string>
+<string name="tool_crop">Recadrer</string>
+<string name="undo">Annuler la modification</string>
+<string name="redo">Rétablir la modification</string>
+<string name="options">Options du projet</string>
+<string name="save">Sauvegarder le projet</string>
+<string name="saved">Enregistré</string>
+<string name="saving">À enregistrer</string>
+<string name="canvas_preview">Aperçu de la composition</string>
+<string name="drag_hint">Glissez sur l’image pour déplacer le calque sélectionné.</string>
+<string name="add_image">Image</string>
+<string name="add_text">Ajouter du texte</string>
+<string name="edit_text">Modifier le texte</string>
+<string name="text_content">Votre texte</string>
+<string name="apply">Appliquer</string>
+<string name="cancel">Annuler</string>
+<string name="close">Fermer</string>
+<string name="hide_layer">Masquer ce calque</string>
+<string name="show_layer">Afficher ce calque</string>
+<string name="layer_up">Monter le calque</string>
+<string name="layer_down">Descendre le calque</string>
+<string name="duplicate">Dupliquer le calque</string>
+<string name="remove_layer">Retirer le calque</string>
+<string name="remove_note">Le calque sera retiré de la composition. Vous pourrez annuler cette modification. La photo source de votre galerie reste intacte.</string>
+<string name="opacity">Opacité</string>
+<string name="blend_mode">Mode de fusion</string>
+<string name="mix_normal">Normal</string>
+<string name="mix_multiply">Produit</string>
+<string name="mix_screen">Écran</string>
+<string name="text_size">Taille du texte</string>
+<string name="color_white">Blanc</string><string name="color_black">Noir</string><string name="color_purple">Violet</string><string name="color_cyan">Cyan</string><string name="color_gold">Doré</string><string name="color_pink">Rose</string>
+<string name="choose_text">Sélectionnez un calque texte dans Calques pour modifier son contenu et sa couleur.</string>
+<string name="choose_layer">Ajoutez ou sélectionnez un calque.</string>
+<string name="choose_image">Sélectionnez un calque image dans Calques.</string>
+<string name="crop_note">Recadrage centré, non destructif : revenez à Original pour retrouver toute la composition.</string>
+<string name="crop_original">Original</string><string name="crop_square">Carré</string><string name="crop_portrait">4:5</string><string name="crop_wide">16:9</string>
+<string name="scale">Échelle</string><string name="rotation">Rotation</string><string name="position_x">Position horizontale</string><string name="position_y">Position verticale</string>
+<string name="reset_transform">Centrer et réinitialiser</string>
+<string name="exposure">Luminosité</string><string name="contrast">Contraste</string><string name="saturation">Saturation</string>
+<string name="reset_adjustments">Réinitialiser les réglages</string>
+<string name="filters_note">Les presets règlent le calque sélectionné. Affinez ensuite dans Réglages.</string>
+<string name="preset_natural">Naturel</string><string name="preset_mono">Monochrome</string><string name="preset_soft">Doux</string><string name="preset_pop">Pop</string><string name="preset_cinema">Cinéma</string><string name="preset_fade">Délavé</string>
+<string name="export_title">Exporter</string>
+<string name="export_note">Choisissez une image ou un projet pour conserver vos calques. Résolution maximale : 2 048 px.</string>
+<string name="export_png">PNG · Galerie</string><string name="export_jpeg">JPEG · Galerie</string><string name="export_document">PNG · Choisir un emplacement</string>
+<string name="export_done">Image exportée. Votre projet reste modifiable.</string>
+<string name="open_result">Ouvrir l’image</string><string name="share">Partager</string>
+<string name="import_notice">Photo copiée dans le projet, jusqu’à 2 048 px. L’original reste intact.</string>
+<string name="limit_layers">La première version accepte jusqu’à 12 calques par projet.</string>
+<string name="error_import">Import impossible. Choisissez une image lisible et vérifiez l’espace disponible.</string>
+<string name="error_save">Le projet n’a pas pu être enregistré. Libérez de l’espace, puis utilisez Sauvegarder.</string>
+<string name="error_render">Aperçu impossible. Un fichier du projet est peut-être manquant ou illisible.</string>
+<string name="error_export">Export impossible. Vérifiez l’espace et l’emplacement choisi. Le projet est conservé.</string>
+<string name="error_memory">Mémoire insuffisante pour cette opération. Fermez d’autres applications et réessayez.</string>
+<string name="error_open">Aucune application disponible pour ouvrir ou partager cette image.</string>
+<string name="tool_paint">Pinceau</string><string name="tool_mask">Masque</string>
+<string name="paint_layer">Peinture</string><string name="add_paint_layer">Nouveau calque de peinture</string>
+<string name="eraser">Gomme</string><string name="brush_size">Épaisseur</string><string name="brush_opacity">Opacité du tracé</string>
+<string name="mask_enabled">Activer le masque</string><string name="mask_hide">Cacher</string><string name="mask_reveal">Révéler</string>
+<string name="choose_mask_image">Sélectionnez un calque image dans Calques pour peindre son masque.</string>
+<string name="choose_paint_layer">Créez un calque de peinture ou sélectionnez-en un dans Calques.</string>
+<string name="paint_hidden">Ce calque est masqué. Affichez-le dans Calques pour dessiner.</string>
+<string name="brush_note">Dessinez sur l’image. La gomme touche uniquement ce calque de peinture. Chaque tracé peut être annulé.</string>
+<string name="mask_hint">Cacher rend la zone transparente ; Révéler la restaure. Le tracé coloré sert de repère pendant le geste, puis le masque est calculé au relâchement.</string>
+<string name="paint_hint">Relâchez pour appliquer le tracé.</string><string name="drawing_surface">Surface de dessin</string>
+<string name="reset_mask">Réinitialiser le masque</string><string name="reset_mask_note">Toute l’image redevient visible. Cette modification peut être annulée.</string>
+<string name="limit_strokes">Limite de tracés atteinte pour ce projet. Utilisez un nouveau projet pour poursuivre.</string>
+<string name="error_stroke">Tracé hors des limites de cette version. Essayez une épaisseur plus petite ou réinitialisez la transformation du calque.</string>
+<string name="tool_view">Zoom</string><string name="view_navigation">Naviguer dans la vue</string>
+<string name="zoom_in">Agrandir la vue</string><string name="zoom_out">Réduire la vue</string><string name="fit_view">Ajuster à l’écran</string>
+<string name="zoom_value">%1$d %%</string>
+<string name="view_hint">Pincez pour zoomer et glissez pour déplacer la vue. Revenez ensuite au Pinceau ou au Masque : le zoom est conservé. Les dimensions de l’image exportée ne changent pas.</string>
+<string name="export_project">Projet modifiable · .sfs.zip</string><string name="import_project">Importer un projet SonFire</string>
+<string name="share_project">Partager le projet exporté</string>
+<string name="project_export_done">Projet portable enregistré avec ses calques et ses images.</string>
+<string name="project_import_done">Projet importé dans une nouvelle copie. Le projet d’origine est conservé.</string>
+<string name="error_project_export">Sauvegarde portable impossible. Vérifiez l’espace et l’emplacement choisi. Votre projet local est conservé.</string>
+<string name="error_project_import">Projet invalide, endommagé ou trop volumineux. Le projet courant est conservé.</string>
+<string name="tool_select">Sélection</string><string name="selection_rectangle">Rectangle</string><string name="selection_lasso">Lasso</string>
+<string name="selection_hint">Tracez sur l’image. La sélection limite les nouveaux tracés du pinceau, de la gomme et du masque. Dans Réglages, activez Limiter à la sélection pour une correction locale.</string>
+<string name="selection_inside">Zone intérieure sélectionnée</string><string name="selection_outside">Zone extérieure sélectionnée</string>
+<string name="selection_invert">Inverser</string><string name="selection_clear">Désélectionner</string>
+<string name="selection_mask">Créer un masque depuis la sélection</string>
+<string name="replace_mask">Remplacer le masque actuel ?</string><string name="replace_mask_note">La sélection remplacera le masque et ses tracés sur ce calque. Vous pourrez annuler cette modification.</string>
+<string name="error_selection">Sélection trop petite ou hors des limites. Tracez une zone plus large ou réinitialisez la transformation du calque.</string>
+<string name="toolbar_label">Outils de retouche</string><string name="tool_panel_label">Réglages de l’outil</string>
+<string name="ui_studio">SONFIRE STUDIO</string><plurals name="ui_layer_count"><item quantity="one">%1$d calque</item><item quantity="other">%1$d calques</item></plurals>
+<string name="ui_collapse">Masquer les réglages</string><string name="ui_expand">Afficher les réglages</string>
+<string name="ui_png_note">Transparence conservée</string><string name="ui_jpeg_note">Fond blanc · Qualité 95</string>
+<string name="ui_project_note">Calques, masques et images</string><string name="ui_folder_note">Enregistrer dans le dossier choisi</string>
+<string name="ui_local_note">Votre atelier local. Vos projets restent sur votre téléphone.</string>
+<string name="home">Accueil</string><string name="delete_project">Supprimer le projet</string>
+<string name="delete_project_named">Supprimer le projet %1$s</string><string name="project_delete_title">Supprimer « %1$s » ?</string>
+<string name="project_delete_note">La copie du projet dans Studio, ses calques et ses images de travail seront supprimés définitivement. Les photos d’origine et les fichiers exportés sont conservés. Pour garder une copie modifiable, exportez d’abord le projet .sfs.zip.</string>
+<string name="project_deleted">Projet supprimé de Studio.</string><string name="project_delete_pending">Projet retiré. Certains fichiers internes restent à nettoyer.</string>
+<string name="error_project_delete">Suppression impossible. Le projet n’a pas pu être retiré correctement. Vérifiez l’espace et réessayez.</string>
+<string name="error_projects">Impossible de charger les projets. Réessayez.</string>
+    <string name="local_mode">Limiter à la sélection</string>
+    <string name="local_note">Réglez les valeurs puis appliquez. La correction reste attachée à cette zone du calque. Annuler permet de revenir en arrière.</string>
+    <string name="local_apply">Appliquer à la sélection</string>
+    <string name="local_clear">Retirer les corrections locales</string>
+    <string name="compare_open">Avant / après</string>
+    <string name="compare_close">Fermer la comparaison</string>
+    <string name="compare_note">Original à gauche · retouche à droite. Cadrage conservé.</string>
+<string name="video_open">Studio vidéo</string>
+<string name="video_title">Montage vidéo</string>
+<string name="video_note">Découpez vos clips, choisissez leur ordre et exportez avec le son.</string>
+<string name="video_limits">Gardez cet écran ouvert pendant le traitement. Le montage vidéo reste temporaire : il n’est pas sauvegardé comme un projet photo.</string>
+<string name="video_add">Ajouter des vidéos</string>
+<string name="video_range">Début %1$.1f s · fin %2$.1f s</string>
+<string name="video_up">Monter</string><string name="video_down">Descendre</string><string name="video_remove">Retirer le clip</string>
+<string name="video_export">Exporter le montage</string><string name="video_cancel">Annuler le traitement</string>
+<string name="video_retry">Réessayer l’enregistrement</string><string name="video_exported">Export enregistré dans la bibliothèque multimédia du téléphone.</string>
+<string name="video_import_error">Vidéo illisible ou accès refusé. Aucun clip existant n’a été retiré.</string>
+<string name="video_export_error">Le traitement a échoué. Vérifiez les formats des clips et l’espace disponible.</string>
+<string name="video_publish_error">Enregistrement impossible. Le MP4 temporaire est conservé pour réessayer dans cet écran.</string>
+<string name="video_cancelled">Traitement annulé. Les sources sont conservées.</string>
+<string name="video_leave">Traitement en cours</string><string name="video_leave_note">Annulez le traitement avant de quitter cet écran. Aucune source ne sera supprimée.</string>
+<string name="video_text">Titre incrusté (facultatif)</string>
+<string name="video_effect_note">Le titre centré et la musique sont appliqués à l’export. L’aperçu lit le clip source avec son audio d’origine.</string>
+<string name="video_music">Choisir une musique</string><string name="video_music_active">Musique choisie · changer</string>
+<string name="video_music_note">La musique remplace le son des clips et boucle si nécessaire jusqu’à la fin du montage.</string><string name="video_music_clear">Conserver le son des clips</string>
+<string name="home_eyebrow">VOTRE ESPACE CRÉATIF</string>
+<string name="home_headline">Créez.\nÀ votre image.</string>
+<string name="home_hero_note">De la première idée au dernier détail.</string>
+<string name="home_start">Commencer une création</string>
+<string name="home_photo_video">PHOTO + VIDÉO</string>
+<string name="home_photo_note">Retouche, calques et sélections locales</string>
+<string name="home_video_note">Découpe, assemblage et bande-son</string>
+<string name="home_projects_note">Reprendre vos compositions photo</string>
+<string name="home_local">Vos créations restent sur votre téléphone</string>
+<string name="home_local_badge">LOCAL</string>
+<string name="v9_project_default">Nouveau montage</string>
+<string name="v9_clip_default">Média</string>
+<string name="v9_copy">copie</string>
+<string name="v9_split_error">Placez la tête de lecture à l’intérieur du clip, à plus de 0,1 s de ses bords.</string>
+<string name="v9_interrupted">Export interrompu. Le projet est conservé ; vous pouvez relancer le traitement.</string>
+<string name="v9_notification_channel">Exports vidéo</string>
+<string name="v9_export_running">Export du montage en cours</string>
+<string name="v9_empty">Ajoutez vos vidéos ou photos pour commencer.</string>
+<string name="v9_preview_error">Aperçu indisponible pour cette composition. Consultez les limites de compatibilité.</string>
+<string name="v9_previous_frame">Image −</string>
+<string name="v9_next_frame">Image +</string>
+<string name="v9_play">Lire</string>
+<string name="v9_pause">Pause</string>
+<string name="v9_fullscreen">Plein écran</string>
+<string name="v9_timeline">TIMELINE · maintenir pour déplacer</string>
+<string name="v9_edit">Montage</string>
+<string name="v9_image">Image</string>
+<string name="v9_audio">Audio</string>
+<string name="v9_titles">Textes</string>
+<string name="v9_graphics">Habillage</string>
+<string name="v9_new">Nouveau montage</string>
+<string name="v9_projects">Projets vidéo</string>
+<string name="v9_rename">Renommer</string>
+<string name="v9_name">Nom du montage</string>
+<string name="v9_duplicate_project">Dupliquer le projet</string>
+<string name="v9_delete_note">Seul le document vidéo sera supprimé. Les médias sources et les exports sont conservés.</string>
+<string name="v9_add_media">Ajouter des vidéos ou photos</string>
+<string name="v9_split">Scinder ici</string>
+<string name="v9_duplicate">Dupliquer</string>
+<string name="v9_freeze">Ajouter un arrêt sur image</string>
+<string name="v9_speed">Vitesse</string>
+<string name="v9_transition">Transition à l’entrée du clip</string>
+<string name="v9_cut">Coupe franche</string>
+<string name="v9_black">Fondu au noir</string>
+<string name="v9_dissolve">Fondu enchaîné</string>
+<string name="v9_slide">Entrée glissée</string>
+<string name="v9_pip">Placer sur la piste de superposition</string>
+<string name="v9_offset">Début dans le montage (secondes)</string>
+<string name="v9_mirror">Miroir horizontal</string>
+<string name="v9_zoom_start">Zoom au début</string>
+<string name="v9_keyframes">Animer entre début et fin</string>
+<string name="v9_zoom_end">Zoom à la fin</string>
+<string name="v9_end_x">Position finale X</string>
+<string name="v9_end_y">Position finale Y</string>
+<string name="v9_free_crop">Recadrage libre du clip</string>
+<string name="v9_left">Bord gauche</string>
+<string name="v9_right">Bord droit</string>
+<string name="v9_top">Bord supérieur</string>
+<string name="v9_bottom">Bord inférieur</string>
+<string name="v9_mute">Couper le son du clip</string>
+<string name="v9_clip_volume">Volume du clip</string>
+<string name="v9_audio_fade">Fondu audio à chaque bord (secondes)</string>
+<string name="v9_mix_note">La musique est mixée avec les clips. Diminuez les volumes pour éviter la saturation. Elle boucle jusqu’à la fin du montage.</string>
+<string name="v9_music_volume">Volume de la musique</string>
+<string name="v9_remove_music">Retirer la musique</string>
+<string name="v9_voice_import">Importer une voix ou un son</string>
+<string name="v9_record">Enregistrer une voix off</string>
+<string name="v9_stop_record">Arrêter et ajouter la voix off</string>
+<string name="v9_microphone_denied">Autorisez le microphone pour enregistrer une voix off.</string>
+<string name="v9_record_error">Enregistrement impossible ou trop court. Réessayez après avoir vérifié le microphone.</string>
+<string name="v9_voice_volume">Volume de la voix off</string>
+<string name="v9_remove_voice">Retirer la voix off</string>
+<string name="v9_waveform">Amplitude audio décodée · 60 premières secondes maximum</string>
+<string name="v9_no_waveform">Aucune amplitude disponible pour cette source.</string>
+<string name="v9_add_caption">Ajouter un titre ou sous-titre</string>
+<string name="v9_caption">Texte synchronisé</string>
+<string name="v9_text_size">Taille du texte</string>
+<string name="v9_sans">Sans sérif</string>
+<string name="v9_serif">Sérif</string>
+<string name="v9_mono">Monospace</string>
+<string name="v9_text_background">Fond contrasté</string>
+<string name="v9_text_bold">Texte gras</string>
+<string name="v9_text_animation">Fondu à l’entrée et à la sortie</string>
+<string name="v9_remove_caption">Retirer ce texte</string>
+<string name="v9_add_sticker">Ajouter une image, un logo ou un sticker</string>
+<string name="v9_graphic">Élément graphique</string>
+<string name="v9_remove_sticker">Retirer cet élément</string>
+<string name="v9_export_settings">Réglages de sortie</string>
+<string name="v9_mp4">Vidéo MP4</string>
+<string name="v9_audio_only">Audio M4A</string>
+<string name="v9_gif">GIF animé</string>
+<string name="v9_fps">%1$d i/s</string>
+<string name="v9_bitrate">Débit vidéo (Mbit/s)</string>
+<string name="v9_estimate">Taille estimée : environ %1$s. Le résultat dépend du codec et du contenu.</string>
+<string name="v9_original">Original</string>
+<string name="v9_landscape">16:9</string>
+<string name="v9_portrait">9:16</string>
+<string name="v9_square">Carré</string>
+<string name="v9_gif_limit">GIF : montage de 10 secondes maximum, 320 pixels de large, 10 images/s et 256 couleurs, sans son.</string>
+<string name="v9_background_note">Le traitement continue en arrière-plan avec une notification. Un arrêt forcé ou une limite système peut l’interrompre ; le montage sauvegardé reste disponible.</string>
+<string name="v9_color">Couleur %1$d</string>
+<string name="v9_pending_export">Un export attend son enregistrement. Réessayez depuis la bannière avant de démarrer une autre sortie.</string>
+<string name="v9_text_outline">Contour sombre</string>
+<string name="v9_height">Hauteur cible du fichier, en pixels</string>
+<string name="v9_codec_note">Le codec peut ajuster certains paramètres. La fréquence choisie est un plafond : aucune image intermédiaire n’est inventée.</string>
+<string name="v9_still_duration">Durée du plan fixe (secondes)</string>
+<string name="v9_export_preview_paused">Aperçu libéré pendant l’export pour réserver les ressources au traitement.</string>
+</resources>
